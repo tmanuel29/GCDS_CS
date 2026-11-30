@@ -13,6 +13,8 @@
 
 import random                                                           # used to place the dots at random spots
 import pygame                                                           # used to play the sound effects
+import os
+os.environ["PYGAME_HIDE_SUPPORT_PROMPT"] = "1"                          # hides the pygame hello prompt 
 
 BOARD_SIZE = 5                                                          # the board is 5 x 5
 NUM_DOTS = 4                                                            # how many dots get hidden
@@ -26,7 +28,7 @@ MISS = "💧"                                                             # a sh
 
 HIT_SOUND = "gun_44mag_11.wav"                                          # plays on a hit
 MISS_SOUND = "splash2 (1).wav"                                          # plays on a miss
-KABOOM_SOUND = "PUT_KABOOM_SOUND_FILE_NAME_HERE.wav"                    # plays when every dot is sunk
+KABOOM_SOUND = "explosion_x.wav"
 
 pygame.init()                                                           # starts pygame
 pygame.mixer.init()                                                     # starts pygame's sound player
@@ -141,7 +143,7 @@ def printStatus(turnsLeft, dotsLeft):
     - None
     """
     print("Turns left: " + str(turnsLeft))
-    print("Dots left: " + str(dotsLeft))
+    print("Ships left: " + str(dotsLeft))
 
 
 def getShot(board):
@@ -296,7 +298,7 @@ def main():
     placeDots(board, NUM_DOTS)
     dotsLeft = countDotsLeft(board)
 
-    print("Welcome to Dot Wars!")
+    print("Welcome to Battleship!")
 
     while not isGameOver(turnsLeft, dotsLeft):                          # one pass of this loop is one turn
         printBoard(board, False)                                        # False keeps the dots hidden
