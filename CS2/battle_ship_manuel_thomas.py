@@ -2,10 +2,9 @@
 # Program: Battleship
 # Author: Thomas Manuel
 # Date: 11/29/26
-# Description: Dot Wars, a simplified game of Battleship. Four dots are hidden
-#              at random on a 5 x 5 board, and the player has 10 turns to find
-#              them by entering a row and column to fire at. Each shot is
-#              reported as a hit or a miss with a sound effect, misses get a
+# Description: Battleship four ships are hidden at random on a 5 x 5 board,
+#              and the player has 10 turns to find them by entering a row and column to fire at. 
+#              Each shot is reported as a hit or a miss with a sound effect, misses get a
 #              hot or cold hint, and the full board is revealed at the end.
 # ***
 
