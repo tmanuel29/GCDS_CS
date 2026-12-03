@@ -6,6 +6,10 @@
 #              and the player has 10 turns to find them by entering a row and column to fire at. 
 #              Each shot is reported as a hit or a miss with a sound effect, misses get a
 #              hot or cold hint, and the full board is revealed at the end.
+#Bonuses:
+#       Hot - Cold 
+#       Sound for hit - miss
+# Used google search for Os.system first line
 # ***
 
 
