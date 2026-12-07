@@ -30,7 +30,7 @@ HIT = "💥"                                                              # a do
 MISS = "💧"                                                             # a shot that missed
 
 HIT_SOUND = "gun_44mag_11.wav"                                          # plays on a hit
-MISS_SOUND = "splash2 (1).wav"                                          # plays on a miss
+MISS_SOUND = "splash2(1).wav"                                          # plays on a miss
 KABOOM_SOUND = "explosion_x.wav"
 
 pygame.init()                                                           # starts pygame
